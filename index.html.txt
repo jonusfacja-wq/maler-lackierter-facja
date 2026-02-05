@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maler- & Lackierermeister Facja | Trier</title>
+    <meta name="description" content="Maler- & Lackierermeister Facja aus Trier – über 25 Jahre Erfahrung. Saubere Arbeit, zuverlässig, Meisterqualität.">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: #0f2f4f;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        .btn {
+            background: #f2c200;
+            color: #000;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #0f2f4f;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .service-box {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .about {
+            background: #f9f9f9;
+            border-radius: 8px;
+            padding: 30px;
+        }
+        .contact {
+            text-align: center;
+        }
+        a.phone {
+            color: #0f2f4f;
+            font-size: 1.4rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        footer {
+            background: #0f2f4f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <!-- Logo kannst du hier einfügen -->
+    <!-- <img src="logo.png" alt="Maler- & Lackierermeister Facja" style="max-width:200px;"> -->
+
+    <h1>Maler- & Lackierermeister Facja</h1>
+    <p>Saubere Arbeit. Zuverlässig. Meisterqualität.<br>Trier</p>
+    <a class="btn" href="tel:+4915210418493">Jetzt anrufen</a>
+</header>
+
+<section>
+    <h2>Unsere Leistungen</h2>
+    <div class="services">
+        <div class="service-box">Innen- & Außenanstriche</div>
+        <div class="service-box">Lackierarbeiten (Türen, Fenster, Geländer)</div>
+        <div class="service-box">Fassadenarbeiten</div>
+        <div class="service-box">Renovierungs- & Sanierungsarbeiten</div>
+        <div class="service-box">Saubere & termingerechte Ausführung</div>
+    </div>
+</section>
+
+<section>
+    <h2>Über uns</h2>
+    <div class="about">
+        <p>
+            Maler- & Lackierermeister Facja ist ein familiengeführter Meisterbetrieb aus Trier.<br><br>
+            Mit über <strong>25 Jahren Berufserfahrung</strong> stehen wir für saubere Arbeit, Zuverlässigkeit und hochwertige Ausführung.<br><br>
+            Wir beraten unsere Kunden persönlich und setzen jedes Projekt fachgerecht und termintreu um.
+        </p>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Kontakt</h2>
+    <p>📍 Trier</p>
+    <p>📞 <a class="phone" href="tel:+4915210418493">+49 152 10418493</a></p>
+    <p>📧 mikelfacja43@gmail.com</p>
+    <p>💬 <a class="phone" href="https://wa.me/4915210418493">WhatsApp schreiben</a></p>
+</section>
+
+<footer>
+    © 2026 Maler- & Lackierermeister Facja · Trier<br>
+    Impressum | Datenschutz
+</footer>
+
+</body>
+</html>
